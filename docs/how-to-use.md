@@ -22,31 +22,15 @@ For example:
 
 You can handle multiple projects in that single Event, but their start timecode should all be **00:00:00:00**.
 
-Then, simply drag-and-drop your **Final Cut Pro (for Mac) library** onto the Library icon drop zone, or click the **Convert Library** button to manually select a **Final Cut Pro (for Mac) library**:
+## Convert Your Library
 
-![](static/transfer-toolbox.png)
+1. Close the Library in Final Cut Pro on your Mac.
+2. Drag the Library (`.fcpbundle`) onto the Library icon in Transfer Toolbox, or click **Convert Library** to select it.
+3. If you see **Multiple Events Detected** or **Invalid Event Name**, click **Cancel** to fix the Library in Final Cut Pro, or **Continue** to proceed despite the warning.
+4. Choose where to save your iPad Project. The save panel opens in the Library's folder and suggests the Library's name with the `.fcpproj` extension. If a Project with that name already exists, choose a different name or folder.
+5. Click **Convert** and wait for the **Library Converted** message.
 
-If you drag in a **Final Cut Pro (for Mac) Library** with multiple Events, you'll be presented with this warning:
-
-![](static/multiple-events.png)
-
-If you drag in a **Final Cut Pro (for Mac) Library** with the wrong Event naming convention, you'll be presented with this warning:
-
-![](static/invalid-event-name.png)
-
-If you've dragged in a valid **Final Cut Pro (for Mac) Library**, or you clicked **OK** to either of the above warnings, you will be presented with a Open Panel to **Grant Access** to that Library:
-
-![](static/grant-access.png)
-
-After clicking **Grant Access**, you'll be presented with a success message:
-
-![](static/victory.png)
-
-You'll now find a `.fcpproj` file in the same folder as your `.fcpbundle`:
-
-![](static/result-files.png)
-
-You can now use [AirDrop](https://support.apple.com/en-au/HT203106#:~:text=Select%20AirDrop%20in%20the%20sidebar,recipient%20shown%20in%20the%20window.), [iCloud Drive](https://support.apple.com/en-au/guide/mac-help/mchle5a61431/mac) or other means (such as putting on an external hard drive or iCloud Drive) to move the project from your Mac to your iPad.
+You'll find the new `.fcpproj` in the folder you chose. Transfer it to your iPad using [AirDrop](https://support.apple.com/en-au/HT203106#:~:text=Select%20AirDrop%20in%20the%20sidebar,recipient%20shown%20in%20the%20window.), [iCloud Drive](https://support.apple.com/en-au/guide/mac-help/mchle5a61431/mac) or an external drive.
 
 You can now continue editing on **Final Cut Pro (for iPad)**!
 

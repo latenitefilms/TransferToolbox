@@ -14,10 +14,12 @@ You can buy Transfer Toolbox today on the Mac App Store! 🥳
 
 You can now easily get from your Mac to your iPad!
 
-Simply drag your existing Final Cut Pro Library into Transfer Toolbox, and a new iPad friendly Project will be created.
+Close your Library in Final Cut Pro and drag it into Transfer Toolbox. Choose where to save your iPad Project and click **Convert**.
 
-You can learn how to use [here](/how-to-use/).
+See [How To Use](/how-to-use/) for step-by-step instructions.
 
 > [:icon-desktop-download: Buy now on the Mac App Store](/buy/)
 
-![](static/transfer-toolbox-v2.png)
+The screenshot below shows Transfer Toolbox v2.0.0. See [System Requirements](/system-requirements/) for the current list of supported Final Cut Pro versions.
+
+![Transfer Toolbox v2.0.0 with the Supported Versions list open](static/transfer-toolbox-v2.png)
