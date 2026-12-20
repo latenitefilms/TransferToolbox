@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848584671648">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851125236540">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>System Requirements</title>
     <meta name="title" content="System Requirements">
-    <meta name="description" content="Transfer Toolbox currently supports the following Final Cut Pro versions:">
+    <meta name="description" content="Transfer Toolbox requires macOS 14.0 or later.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://transfertoolbox.fcp.cafe/system-requirements/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://transfertoolbox.fcp.cafe/system-requirements/">
     <meta property="og:title" content="System Requirements">
-    <meta property="og:description" content="Transfer Toolbox currently supports the following Final Cut Pro versions:">
+    <meta property="og:description" content="Transfer Toolbox requires macOS 14.0 or later.">
     <meta property="og:image" content="https://transfertoolbox.fcp.cafe/static/thumbnail.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://transfertoolbox.fcp.cafe/system-requirements/">
     <meta name="twitter:title" content="System Requirements">
-    <meta name="twitter:description" content="Transfer Toolbox currently supports the following Final Cut Pro versions:">
+    <meta name="twitter:description" content="Transfer Toolbox requires macOS 14.0 or later.">
     <meta name="twitter:image" content="https://transfertoolbox.fcp.cafe/static/thumbnail.jpg">
     <meta name="twitter:image:alt" content="System Requirements">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.848584671648" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851125236540" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.848584671648" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851125236540" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.848584671648" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851125236540" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -255,7 +255,8 @@
 
                 <!-- Page content  -->
 <h1 id="system-requirements">System Requirements</h1>
-<p>Transfer Toolbox currently supports the following Final Cut Pro versions:</p>
+<p>Transfer Toolbox requires <strong>macOS 14.0 or later</strong>.</p>
+<p>The version of Final Cut Pro for Mac that last saved your library determines which iPad format Transfer Toolbox selects automatically.</p>
 <retype-table copy-text="Mac Version | iPad Version
 ------------|----------------
 v10.7       | v1.3
@@ -266,7 +267,9 @@ v11.1.1     | v2.2.1
 v11.2       | v2.3
 v12.0       | v3.0
 v12.3       | v3.4
-v12.4       | v3.4">
+v12.4       | v3.4
+v13.0       | v4.0
+v13.0.1     | v4.0">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -312,6 +315,14 @@ v12.4       | v3.4">
 <td>v12.4</td>
 <td>v3.4</td>
 </tr>
+<tr>
+<td>v13.0</td>
+<td>v4.0</td>
+</tr>
+<tr>
+<td>v13.0.1</td>
+<td>v4.0</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -339,6 +350,17 @@ v12.4       | v3.4">
                 <span class="card-compact-title">How To Use</span>
             </div>
             <p class="card-compact-description">Final Cut Pro for iPad is very different to the Mac version, so there are a bunch of known issues and limitations. Please read this entire page carefully, and do workflow tests before using on a production job.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M11.03 2.59a1.501 1.501 0 0 1 1.94 0l7.5 6.363a1.5 1.5 0 0 1 .53 1.144V19.5a1.5 1.5 0 0 1-1.5 1.5h-5.75a.75.75 0 0 1-.75-.75V14h-2v6.25a.75.75 0 0 1-.75.75H4.5A1.5 1.5 0 0 1 3 19.5v-9.403c0-.44.194-.859.53-1.144ZM12 3.734l-7.5 6.363V19.5h5v-6.25a.75.75 0 0 1 .75-.75h3.5a.75.75 0 0 1 .75.75v6.25h5v-9.403Z"/></svg></span>
+                <span class="card-compact-title">Transfer Toolbox</span>
+            </div>
+            <p class="card-compact-description">Transfer Toolbox allows you to convert Final Cut Pro (for Mac) Libraries into Final Cut Pro (for iPad) Projects!</p>
         </div>
     </a>
 </div>

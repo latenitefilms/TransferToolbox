@@ -4,7 +4,7 @@
 
 - [Transfer Toolbox](https://transfertoolbox.fcp.cafe/readme.md): Transfer Toolbox
 - [Buy](https://transfertoolbox.fcp.cafe/buy.md): Buy on the Mac App Store
-- [System Requirements](https://transfertoolbox.fcp.cafe/system-requirements.md): Transfer Toolbox currently supports the following Final Cut Pro versions:
+- [System Requirements](https://transfertoolbox.fcp.cafe/system-requirements.md): Transfer Toolbox requires macOS 14.0 or later.
 - [How To Use](https://transfertoolbox.fcp.cafe/how-to-use.md): Final Cut Pro for iPad is very different to the Mac version, so there are a bunch of known issues and limitations. Please read this entire page carefully, and do workflow tests before using on a production job.
 - [Workflow](https://transfertoolbox.fcp.cafe/workflow.md): Why exactly would you want to move from a Mac to an iPad for Final Cut Pro?
 - [Support](https://transfertoolbox.fcp.cafe/support.md): If you run into any bugs, crashes, or you have a feature request, you can post an issue here.

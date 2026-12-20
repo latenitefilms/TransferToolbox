@@ -1,5 +1,15 @@
 # Release Notes
 
+### 2.1.1
+
+**🎉 Released:**
+- 21st December 2026
+
+**🔨 Improvements:**
+- Added support for converting Final Cut Pro v13.0.1 (for Mac) and Final Cut Pro Creator Studio v13.0.1 (for Mac) libraries to Final Cut Pro Creator Studio v4.0 (for iPad).
+
+---
+
 ### 2.1.0
 
 **🎉 Released:**
